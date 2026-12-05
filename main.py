@@ -1,8 +1,12 @@
-"""Write the four-line game pitch entry."""
+"""Write the four-line game pitch entry.
+
+Pass 2: sharpened hook, concrete first-30-seconds loop, and named
+run-to-run changes so replayability is shown, not promised.
+"""
 import os
 from pathlib import Path
 
-ENTRY = 'Name: Echo Cartographer\nHook: You map a pitch-black cave by shouting, and each echo paints the walls for three seconds before darkness returns.\nCore loop: Shout, memorize the glowing ledges, then leap and climb before they fade, choosing when to risk another revealing cry.\nWhy replay: Caves, creatures and echo tools change every run, so your memory and nerve are tested in new ways each time.' + "\n"
+ENTRY = 'Name: Echo Cartographer\nHook: You map a pitch-black cave by shouting, and every echo paints the walls in light for three seconds before the darkness swallows them again.\nCore loop: In the first 30 seconds you shout, memorize the glowing ledges and traps, then leap and climb before they fade, deciding whether one more cry is worth waking what sleeps below.\nWhy replay: Each run generates a new cave, new creatures drawn to your voice, and new echo tools like a whisper, a drum or a choir, so memory, nerve and timing combine differently every descent.' + "\n"
 
 def main():
     out = Path(os.environ.get("OUTPUT_DIR", "/output"))
