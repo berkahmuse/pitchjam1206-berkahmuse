@@ -2,6 +2,8 @@
 
 Pass 2: sharpened hook, concrete first-30-seconds loop, and named
 run-to-run changes so replayability is shown, not promised.
+Verified: deterministic four-line pitch, rerun byte-identical.
+Gate: UTF-8 entry.txt within 800 characters and 120 words.
 """
 import os
 from pathlib import Path
